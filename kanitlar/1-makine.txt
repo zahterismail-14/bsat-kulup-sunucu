@@ -1,0 +1,8 @@
+               total        used        free      shared  buff/cache   available
+Mem:           943Mi       303Mi       207Mi       1.1Mi       515Mi       639Mi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       3.9G  2.4G  1.4G  64% /
+1
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s1           UP             192.168.252.2/24 metric 1024 fd8c:b383:2d55:fca9:5054:ff:fedb:fcc4/64 fe80::5054:ff:fedb:fcc4/64 
