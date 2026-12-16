@@ -1,0 +1,8 @@
+Dec 16 18:06:13 bsat systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 16 18:06:13 bsat systemd[1]: nginx.service: Deactivated successfully.
+Dec 16 18:06:13 bsat systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 16 18:06:13 bsat systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 16 18:06:13 bsat systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+::1 - - [16/Dec/2026:18:10:54 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
+192.168.252.1 - - [16/Dec/2026:18:11:08 +0300] "GET / HTTP/1.1" 200 337 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15"
+192.168.252.1 - - [16/Dec/2026:18:11:08 +0300] "GET /favicon.ico HTTP/1.1" 404 134 "http://192.168.252.2:8001/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15"
